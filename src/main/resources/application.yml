@@ -1,0 +1,10 @@
+# In application.yml
+spring:
+  ai:
+    deepseek:
+      api-key: sk-8d63ec3c8eda48d7acd3617ac7fb6568
+  data:
+    redis:
+      port: 6379
+      password:
+      host: localhost
